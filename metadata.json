@@ -1,0 +1,5 @@
+{
+  "name": "คำนวณ DCA",
+  "description": "An intelligent web application that allows users to visualize their stock portfolio and receive AI-powered analysis and adjustment suggestions from Google's Gemini Pro model.",
+  "requestFramePermissions": []
+}
